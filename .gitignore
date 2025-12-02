@@ -5,8 +5,6 @@ yarn-debug.log*
 yarn-error.log*
 
 # Variables de entorno
-.env
-.env.local
 .env.*.local
 
 # Archivos de uploads (vouchers)
@@ -23,7 +21,6 @@ uploads/*
 Thumbs.db
 
 # IDE
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -32,3 +29,7 @@ Thumbs.db
 # Docker
 .dockerignore
 
+temp_auto_push.bat
+temp_interactive_push.bat
+branch_structure.json
+config.bat
